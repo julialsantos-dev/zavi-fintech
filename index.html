@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zavi | Dashboard</title>
+
+  <!-- Fonte Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- CSS próprio -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="fundo-app text-slate-800">
+
+  <div class="flex min-h-screen">
+
+    <!-- ========== MENU LATERAL (computador) ========== -->
+    <aside class="sidebar hidden md:flex flex-col justify-between w-60 shrink-0 px-4 py-6">
+      <div>
+        <!-- Logo -->
+        <div class="flex items-center gap-2 px-2 mb-8">
+          <span class="logo-z">Z</span>
+          <span class="text-white text-2xl font-semibold">zavi</span>
+        </div>
+
+        <!-- Navegação -->
+        <nav class="flex flex-col gap-1 text-sm">
+          <a href="#" class="item-menu ativo">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            Dashboard
+          </a>
+          <a href="#" class="item-menu">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+            Lançamentos/Despesas
+          </a>
+          <a href="#" class="item-menu">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
+            Categorias
+          </a>
+          <a href="#" class="item-menu">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg>
+            Relatórios
+          </a>
+        </nav>
+      </div>
+
+      <!-- Usuário -->
+      <div class="flex items-center justify-between px-2">
+        <div class="flex items-center gap-2">
+          <span class="avatar">J</span>
+          <span class="text-white text-sm">Júlia Silva</span>
+        </div>
+        <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+      </div>
+    </aside>
+
+    <!-- ========== CONTEÚDO ========== -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Barra superior (só no celular) -->
+      <header class="sidebar md:hidden px-4 py-3">
+        <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center gap-2">
+            <span class="logo-z">Z</span>
+            <span class="text-white text-xl font-semibold">zavi</span>
+          </div>
+          <span class="avatar">J</span>
+        </div>
+        <nav class="flex gap-2 overflow-x-auto text-xs">
+          <a href="#" class="item-menu ativo whitespace-nowrap">Dashboard</a>
+          <a href="#" class="item-menu whitespace-nowrap">Despesas</a>
+          <a href="#" class="item-menu whitespace-nowrap">Categorias</a>
+          <a href="#" class="item-menu whitespace-nowrap">Relatórios</a>
+        </nav>
+      </header>
+
+      <main class="p-4 md:p-8 flex flex-col gap-5">
+
+        <!-- Saudação + ações -->
+        <section class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h1 class="titulo text-2xl font-bold">Olá, Júlia!</h1>
+            <p class="text-sm text-slate-400">Aqui está o resumo das suas finanças.</p>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <div class="campo flex items-center justify-between gap-3 px-3 py-2 text-sm text-slate-500">
+              <span class="flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                Outubro / 2024
+              </span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+            <a href="#" class="botao-primario flex items-center justify-center gap-2 px-5 py-2 text-sm font-medium">
+              <span class="text-lg leading-none">+</span> Nova Despesa
+            </a>
+          </div>
+        </section>
+
+        <!-- Cards de resumo -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="card-azul flex items-center gap-4 p-5">
+            <span class="icone-card bg-blue-600">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M16 13h2M2 10h20"/></svg>
+            </span>
+            <div>
+              <p class="text-sm text-slate-500">Gasto total do mês</p>
+              <p class="titulo text-2xl md:text-3xl font-bold">R$ 3.450,00</p>
+            </div>
+          </div>
+          <div class="card-roxo flex items-center gap-4 p-5">
+            <span class="icone-card bg-purple-500">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+            </span>
+            <div>
+              <p class="text-sm text-slate-500">Total de registros</p>
+              <p class="titulo text-2xl md:text-3xl font-bold">23</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Despesas por categoria -->
+        <section class="card p-5">
+          <h2 class="titulo font-semibold mb-5">Despesas por Categoria</h2>
+          <div class="flex flex-col md:flex-row items-center gap-8 md:gap-16">
+
+            <!-- Gráfico de rosca feito com CSS -->
+            <div class="rosca">
+              <div class="rosca-centro">
+                <p class="titulo font-bold text-lg">R$ 3.450</p>
+                <p class="text-xs text-slate-400">Total</p>
+              </div>
+            </div>
+
+            <!-- Legenda -->
+            <ul class="w-full flex flex-col gap-3 text-sm text-slate-500">
+              <li class="flex justify-between"><span class="flex items-center gap-2"><span class="ponto cor-alimentacao"></span>Alimentação</span><span>40%</span></li>
+              <li class="flex justify-between"><span class="flex items-center gap-2"><span class="ponto cor-moradia"></span>Moradia</span><span>30%</span></li>
+              <li class="flex justify-between"><span class="flex items-center gap-2"><span class="ponto cor-lazer"></span>Lazer</span><span>15%</span></li>
+              <li class="flex justify-between"><span class="flex items-center gap-2"><span class="ponto cor-transporte"></span>Transporte</span><span>10%</span></li>
+              <li class="flex justify-between"><span class="flex items-center gap-2"><span class="ponto cor-outros"></span>Outros</span><span>5%</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Últimas despesas -->
+        <section class="card p-5">
+          <div class="flex items-center justify-between mb-3">
+            <h2 class="titulo font-semibold">Últimas Despesas</h2>
+            <a href="#" class="text-sm text-blue-600 hover:underline">Ver todas</a>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="tabela w-full text-left text-sm min-w-[520px]">
+              <thead>
+                <tr>
+                  <th>Data</th>
+                  <th>Descrição</th>
+                  <th>Categoria</th>
+                  <th>Valor</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>07/10/2024</td>
+                  <td>Supermercado</td>
+                  <td><span class="flex items-center gap-2"><span class="ponto cor-alimentacao"></span>Alimentação</span></td>
+                  <td>R$ 250,00</td>
+                </tr>
+                <tr>
+                  <td>06/10/2024</td>
+                  <td>Aluguel</td>
+                  <td><span class="flex items-center gap-2"><span class="ponto cor-moradia"></span>Moradia</span></td>
+                  <td>R$ 1.200,00</td>
+                </tr>
+                <tr>
+                  <td>05/10/2024</td>
+                  <td>Cinema</td>
+                  <td><span class="flex items-center gap-2"><span class="ponto cor-lazer"></span>Lazer</span></td>
+                  <td>R$ 60,00</td>
+                </tr>
+                <tr>
+                  <td>04/10/2024</td>
+                  <td>Uber</td>
+                  <td><span class="flex items-center gap-2"><span class="ponto cor-transporte"></span>Transporte</span></td>
+                  <td>R$ 40,00</td>
+                </tr>
+                <tr>
+                  <td>03/10/2024</td>
+                  <td>Farmácia</td>
+                  <td><span class="flex items-center gap-2"><span class="ponto cor-outros"></span>Outros</span></td>
+                  <td>R$ 120,00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+/* ===== Identidade visual Zavi ===== */
+:root {
+  --azul-escuro: #0f1f3d;      /* menu lateral */
+  --azul: #2563eb;             /* botões e item ativo */
+  --azul-hover: #1d4ed8;
+  --fundo: #f4f7fc;            /* fundo da página */
+  --texto-titulo: #16213e;
+
+  /* cores das categorias */
+  --alimentacao: #fb923c;
+  --moradia: #2563eb;
+  --lazer: #a855f7;
+  --transporte: #34d399;
+  --outros: #9ca3af;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+.fundo-app {
+  background-color: var(--fundo);
+}
+
+.titulo {
+  color: var(--texto-titulo);
+}
+
+/* ===== Menu lateral ===== */
+.sidebar {
+  background-color: var(--azul-escuro);
+}
+
+.logo-z {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  font-weight: 800;
+  font-size: 26px;
+  color: transparent;
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.item-menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #94a3b8;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.item-menu:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+}
+
+.item-menu.ativo {
+  background-color: var(--azul);
+  color: #ffffff;
+}
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: var(--azul-escuro);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* ===== Campos e botões ===== */
+.campo {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  min-width: 180px;
+}
+
+.botao-primario {
+  background-color: var(--azul);
+  color: #ffffff;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.botao-primario:hover {
+  background-color: var(--azul-hover);
+}
+
+/* ===== Cards ===== */
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(15, 31, 61, 0.05);
+}
+
+.card-azul {
+  background-color: #e8f0fe;
+  border-radius: 12px;
+}
+
+.card-roxo {
+  background-color: #f1eafe;
+  border-radius: 12px;
+}
+
+.icone-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  color: #ffffff;
+}
+
+/* ===== Gráfico de rosca (só CSS) ===== */
+.rosca {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--alimentacao) 0% 40%,
+    var(--moradia) 40% 70%,
+    var(--lazer) 70% 85%,
+    var(--transporte) 85% 95%,
+    var(--outros) 95% 100%
+  );
+}
+
+.rosca-centro {
+  position: absolute;
+  inset: 28px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Bolinhas de categoria ===== */
+.ponto {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}
+
+.cor-alimentacao { background-color: var(--alimentacao); }
+.cor-moradia     { background-color: var(--moradia); }
+.cor-lazer       { background-color: var(--lazer); }
+.cor-transporte  { background-color: var(--transporte); }
+.cor-outros      { background-color: var(--outros); }
+
+/* ===== Tabela ===== */
+.tabela thead tr {
+  background-color: #f4f7fc;
+}
+
+.tabela th {
+  padding: 8px 10px;
+  font-weight: 600;
+  color: var(--texto-titulo);
+  font-size: 12px;
+}
+
+.tabela td {
+  padding: 10px;
+  color: #64748b;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.tabela tbody tr:hover {
+  background-color: #f8fafc;
+}
